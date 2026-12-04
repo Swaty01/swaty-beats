@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWATY BEATS | Beat Marketplace</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0b0b12;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 7%;
+      background: #12121d;
+      border-bottom: 1px solid #29283a;
+    }
+    .logo { font-size: 25px; font-weight: bold; color: #a78bfa; }
+    nav a {
+      color: white; text-decoration: none;
+      margin-left: 20px; font-size: 14px;
+    }
+    .hero {
+      text-align: center;
+      padding: 90px 20px;
+      background: radial-gradient(circle at top, #302052, #0b0b12 70%);
+    }
+    .hero h1 { font-size: clamp(38px, 7vw, 65px); margin-bottom: 18px; }
+    .hero span { color: #a78bfa; }
+    .hero p { color: #c4c0d0; margin-bottom: 30px; }
+    .btn {
+      display: inline-block; padding: 14px 25px;
+      background: #8b5cf6; color: white;
+      border: none; border-radius: 8px;
+      text-decoration: none; cursor: pointer;
+    }
+    section { padding: 55px 7%; }
+    h2 { margin-bottom: 25px; }
+    .beats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #171725; padding: 18px;
+      border: 1px solid #29283a; border-radius: 12px;
+    }
+    .cover {
+      height: 135px; background: linear-gradient(135deg,#402568,#141424);
+      border-radius: 8px; display: grid;
+      place-items: center; font-size: 42px; margin-bottom: 15px;
+    }
+    .card p { color: #aaa5ba; margin: 9px 0; }
+    .price { color: #a78bfa; font-weight: bold; }
+    .join {
+      text-align: center; background: #171725;
+      border-radius: 16px; padding: 45px 20px;
+    }
+    footer {
+      text-align: center; padding: 25px;
+      color: #aaa5ba; border-top: 1px solid #29283a;
+    }
+    @media(max-width:600px) {
+      header { flex-direction: column; gap: 15px; }
+      nav a { margin: 0 7px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🎧 SWATY BEATS</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#store">Beat Store</a>
+    <a href="#join">Join</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Your Sound.<br><span>Your Success.</span></h1>
+  <p>Discover, buy and sell quality music beats.</p>
+  <a href="#store" class="btn">Explore Beats</a>
+</div>
+
+<section id="store">
+  <h2>🔥 Latest Beats</h2>
+  <div class="beats">
+    <div class="card">
+      <div class="cover">🎹</div>
+      <h3>Afrobeat Vibes</h3>
+      <p>Producer: SWATY</p>
+      <div class="price">TSh 15,000</div>
+    </div>
+    <div class="card">
+      <div class="cover">🎧</div>
+      <h3>Bongo Flava</h3>
+      <p>Producer: SWATY</p>
+      <div class="price">TSh 20,000</div>
+    </div>
+    <div class="card">
+      <div class="cover">🎼</div>
+      <h3>Gospel Inspiration</h3>
+      <p>Producer: SWATY</p>
+      <div class="price">TSh 12,000</div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="join">
+    <h2>Become a SWATY BEATS Producer</h2>
+    <p style="margin:15px 0;color:#c4c0d0">
+      Join our music marketplace and sell your beats.
+    </p>
+    <h2 style="color:#a78bfa">TSh 20,000 / Year</h2>
+    <a href="mailto:admin@swatybeats.com" class="btn">
+      Join as Producer
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 SWATY BEATS. All Rights Reserved.
+</footer>
+
+</body>
+</html>
